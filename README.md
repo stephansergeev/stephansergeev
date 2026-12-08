@@ -1,18 +1,20 @@
 ## Stephan Sergeev
 
-I build and fix sales systems. Pipelines, handoffs between teams, client data,
-outreach, and the automation that holds it together.
+I build AI agents and automations for sales teams. They sort incoming requests,
+prepare follow-ups, build client reports and keep the CRM up to date, and they wait
+for a person's yes before anything goes out.
 
-Right now I run a sales department in high-ticket complex sales. Most of what I
-build is internal and sits under NDA, so this profile is deliberately thin.
+I've worked in sales for five years and still run a sales department in high-ticket
+deals. Most of what I build there is internal and under NDA, so the public part of
+this profile is small.
 
-**Public work**
+### Public work
 
-- [Lockstep Sync](https://github.com/stephansergeev/obsidian-lockstep-sync) —
-  sync an Obsidian vault between desktop, iOS and Android through your own
-  server. Self-hosted, end to end encrypted, MIT.
+- [Lockstep Sync](https://github.com/stephansergeev/obsidian-lockstep-sync): two-way
+  Obsidian vault sync between desktop and phone through a server you run. One Go
+  binary with SQLite, end-to-end encrypted, MIT.
 
-**Elsewhere**
+### Elsewhere
 
 - [stephansergeev.com](https://stephansergeev.com)
 - [LinkedIn](https://www.linkedin.com/in/stephansergeev/)
